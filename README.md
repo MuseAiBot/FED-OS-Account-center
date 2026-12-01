@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # FedPromptly Center
 
 A FedPromptly account-settings preview for seeing how a Muse connection, a shared profile, and network settings fit together.
