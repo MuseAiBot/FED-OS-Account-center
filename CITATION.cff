@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use FED-OS-Account-center, please cite it as below."
+type: software
+title: FED-OS-Account-center
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FedPromptly Center - an account-settings preview showing how a Muse connection, a shared profile, and network settings fit together."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/FED-OS-Account-center"
+url: "https://museaibot.github.io/FED-OS-Account-center/"
+license: MIT
+keywords:
+  - account
+  - fedpromptly
+  - frontend
+  - muse-ai
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
