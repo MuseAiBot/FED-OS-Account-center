@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FED-OS-Account-center&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FED-OS-Account-center banner" />
+
 # FED-OS-Account-center
 
 ![FED-OS-Account-center](assets/hero.svg)
