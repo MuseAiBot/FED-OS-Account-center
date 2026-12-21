@@ -2,7 +2,7 @@
 
 # FED-OS-Account-center
 
-![FED-OS-Account-center](assets/hero.svg)
+
 > FedPromptly Center - an account-settings preview showing how a Muse connection, a shared profile, and network settings fit together.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
